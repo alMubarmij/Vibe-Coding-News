@@ -1,0 +1,1554 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>البرمجة بالذكاء الاصطناعي، نشرة الروابط | الاثنين ٧ ديسمبر ٢٠٢٦</title>
+<meta name="description" content="مدونة روابط يومية لأحدث أخبار البرمجة بالذكاء الاصطناعي وأدواتها.">
+<meta name="theme-color" content="#FAFAFA" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#09090B" media="(prefers-color-scheme: dark)">
+<meta property="og:title" content="نشرة البرمجة بالذكاء الاصطناعي، الاثنين ٧ ديسمبر ٢٠٢٦">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --primary:#18181B; --on-primary:#FFFFFF; --secondary:#3F3F46;
+  --accent:#EC4899; --accent-fill:#A3E635; --accent-2:#38BDF8;
+  --ring:#EC4899; --on-accent:#09090B;
+  --badge-bg:#EC4899; --badge-fg:#FFFFFF;
+  --bg:#FAFAFA; --fg:#09090B; --muted:#E8ECF0;
+  --surface:#FFFFFF; --border:#E4E4E7;
+  --dim:#52525B;
+  --s1:.5rem; --s2:1rem; --s3:1.5rem; --s4:2rem; --s6:3rem; --s8:4rem;
+  --r:14px;
+  --ease:cubic-bezier(.22,.8,.26,1);
+  --glass:var(--surface); --glass-strong:var(--surface);
+  --shadow:0 1px 2px rgba(9,9,11,.05);
+  --shadow-lg:0 2px 6px rgba(9,9,11,.06),0 22px 44px -18px rgba(163,230,53,.30);
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --primary:#FAFAFA; --on-primary:#09090B; --secondary:#A1A1AA;
+    --accent:#EC4899; --accent-fill:#A3E635; --accent-2:#7DD3FC;
+    --ring:#D946EF; --on-accent:#09090B;
+    --badge-bg:#A3E635; --badge-fg:#09090B;
+    --bg:#09090B; --fg:#FAFAFA; --muted:#18181B;
+    --surface:#131316; --border:#27272A;
+    --dim:#A1A1AA;
+    --glass:var(--surface); --glass-strong:var(--surface);
+    --shadow:0 1px 2px rgba(0,0,0,.5);
+    --shadow-lg:0 1px 2px rgba(0,0,0,.6),0 24px 48px -18px rgba(163,230,53,.28);
+    color-scheme:dark;
+  }
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scrollbar-width:thin;scrollbar-color:color-mix(in srgb,var(--accent-fill) 45%,var(--border)) transparent}
+::-webkit-scrollbar{width:10px;height:10px}
+::-webkit-scrollbar-track{background:transparent}
+::-webkit-scrollbar-thumb{background:color-mix(in srgb,var(--accent-fill) 45%,var(--border));border-radius:999px;border:3px solid transparent;background-clip:content-box}
+::-webkit-scrollbar-thumb:hover{background-color:var(--accent-fill)}
+body{
+  margin:0; background:var(--bg); color:var(--fg);
+  font-family:'Tajawal',system-ui,sans-serif; font-size:17px; line-height:1.8;
+  font-weight:400; text-rendering:optimizeLegibility;
+  padding-inline:var(--s3); padding-block-end:var(--s8);
+}
+body::before{
+  content:""; position:fixed; inset:0; z-index:-1; pointer-events:none;
+  background:
+    radial-gradient(52rem 30rem at 88% -6%,color-mix(in srgb,var(--accent-fill) 20%,transparent),transparent 62%),
+    radial-gradient(46rem 28rem at 4% 10%,color-mix(in srgb,var(--accent-2) 18%,transparent),transparent 60%),
+    radial-gradient(42rem 32rem at 50% 112%,color-mix(in srgb,var(--accent-fill) 13%,transparent),transparent 62%);
+}
+::selection{background:color-mix(in srgb,var(--accent-fill) 30%,transparent)}
+h1,h2,h3{font-family:'Cairo',system-ui,sans-serif;line-height:1.3;margin:0}
+a{color:inherit}
+.wrap{max-width:820px;margin-inline:auto}
+
+/* ── Header ─────────────────────────────── */
+.hero{
+  position:relative;padding-block:var(--s8) var(--s6);
+  border-block-end:1px solid var(--border);
+}
+.hero::after{
+  content:""; position:absolute; inset-inline:0; bottom:-1px; height:1px;
+  background:linear-gradient(90deg,transparent,color-mix(in srgb,var(--accent-fill) 60%,transparent) 30%,color-mix(in srgb,var(--accent-2) 60%,transparent) 70%,transparent);
+}
+h1{
+  font-size:clamp(1.05rem,4.6vw,2.9rem);font-weight:900;letter-spacing:-.02em;
+  margin-block-end:var(--s2);white-space:nowrap;
+}
+.h1-accent{color:var(--accent)}
+.lede{font-size:1.06rem;color:var(--dim);max-width:60ch;margin:0 0 var(--s3)}
+.stamp{
+  display:flex;flex-wrap:wrap;gap:var(--s1) var(--s3);align-items:center;
+  font-family:'Cairo',sans-serif;font-size:.86rem;font-weight:600;color:var(--dim);
+}
+.stamp-item{display:inline-flex;align-items:center;gap:.45rem}
+.stamp-item svg{width:15px;height:15px;color:var(--accent);flex:none}
+.stamp b{color:var(--fg)}
+
+/* ── Category chips ─────────────────────── */
+.chips{
+  display:flex;gap:var(--s1);flex-wrap:wrap;
+  padding-block:var(--s3);position:relative;z-index:20;
+  background:var(--surface);
+  border-block-end:1px solid var(--border);
+  box-shadow:0 6px 20px -20px rgba(9,9,11,.25);
+}
+.chip{
+  display:inline-flex;align-items:center;min-height:38px;padding:0 .95rem;
+  font-family:'Cairo',sans-serif;font-size:.83rem;font-weight:600;
+  border:1px solid var(--border);border-radius:999px;
+  background:var(--surface);color:var(--fg);text-decoration:none;cursor:pointer;
+  transition:border-color .22s var(--ease),background .22s var(--ease),color .22s var(--ease),transform .22s var(--ease),box-shadow .22s var(--ease);
+}
+.chip:hover{
+  border-color:color-mix(in srgb,var(--accent-fill) 60%,var(--border));
+  color:var(--accent);transform:translateY(-1px);
+  box-shadow:0 6px 16px -12px color-mix(in srgb,var(--accent-fill) 55%,transparent);
+}
+
+/* ── Items ──────────────────────────────── */
+.cat{padding-block:var(--s6) var(--s2);scroll-margin-top:80px}
+.cat-title{
+  font-size:clamp(1.35rem,3.6vw,1.85rem);font-weight:800;letter-spacing:-.02em;
+  display:flex;align-items:center;gap:.6rem;margin-block-end:var(--s3);
+}
+.cat-count{
+  font-size:.72rem;font-weight:700;color:var(--dim);background:var(--muted);
+  border:1px solid var(--border);border-radius:999px;padding:.15rem .65rem;
+}
+.items{list-style:none;margin:0;padding:0;display:grid;gap:var(--s2)}
+.item{
+  position:relative;
+  background:var(--surface);border:1px solid var(--border);border-radius:var(--r);
+  padding:var(--s3);padding-left:3.6rem;padding-right:3rem;
+  transition:border-color .25s var(--ease),box-shadow .25s var(--ease);
+}
+.item-ico{
+  position:absolute;top:var(--s3);right:var(--s2);
+  width:22px;height:22px;display:grid;place-items:center;
+  color:var(--accent);pointer-events:none;
+  transition:color .25s var(--ease),transform .25s var(--ease);
+}
+.item-ico svg{width:22px;height:22px}
+.item:hover .item-ico{color:var(--accent);transform:scale(1.08)}
+.item.is-dead .item-ico{color:#b91c1c}
+@media (prefers-color-scheme:dark){
+  .item.is-dead .item-ico{color:#fca5a5}
+}
+.item::after{
+  content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;
+  opacity:0;transition:opacity .25s ease;
+  background:linear-gradient(135deg,color-mix(in srgb,var(--accent-fill) 8%,transparent),transparent 48%);
+}
+.item:hover{
+  border-color:color-mix(in srgb,var(--accent-fill) 55%,var(--border));
+  box-shadow:var(--shadow-lg);
+}
+.item:hover::after{opacity:1}
+.item-link{text-decoration:none;display:block}
+.item-title{
+  font-size:1.14rem;font-weight:700;letter-spacing:-.01em;
+  display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;
+  transition:color .2s ease,transform .25s var(--ease);
+}
+.item-link:hover .item-title{color:var(--accent);transform:translateX(-4px)}
+.item-summary{margin:.6rem 0 var(--s2);color:var(--dim);font-size:.97rem}
+.item-foot{
+  display:flex;justify-content:space-between;align-items:center;gap:var(--s2);
+  flex-wrap:wrap;padding-block-start:var(--s1);border-block-start:1px dashed var(--border);
+}
+.item-meta{font-family:'Cairo',sans-serif;font-size:.78rem;color:var(--dim);font-weight:600}
+.item-url{
+  display:inline-flex;align-items:center;gap:.4rem;min-height:44px;
+  font-family:'Cairo',sans-serif;font-size:.82rem;font-weight:700;
+  color:var(--accent);text-decoration:none;cursor:pointer;
+  transition:color .2s ease;
+}
+.item-url svg{width:15px;height:15px;transition:transform .2s var(--ease)}
+.item-url:hover svg{transform:translateX(-4px)}
+.badge{
+  font-family:'Cairo',sans-serif;font-size:.68rem;font-weight:700;
+  padding:.12rem .5rem;border-radius:999px;
+}
+.badge-video{
+  background:var(--badge-bg);color:var(--badge-fg);
+  box-shadow:0 4px 12px -6px color-mix(in srgb,var(--accent-fill) 50%,transparent);
+}
+/* ── Dead-link state ────────────────────── */
+.item.is-dead{
+  border-style:dashed;
+  border-color:color-mix(in srgb,var(--border) 60%,#ef4444);
+}
+.item.is-dead .item-link{cursor:default}
+.item.is-dead .item-title{color:var(--dim)}
+.item-dead-note{
+  display:inline-flex;align-items:center;gap:.35rem;
+  font-family:'Cairo',sans-serif;font-size:.76rem;font-weight:700;
+  color:#b91c1c;background:color-mix(in srgb,#ef4444 12%,transparent);
+  border:1px solid color-mix(in srgb,#ef4444 35%,transparent);
+  border-radius:999px;padding:.15rem .6rem;
+}
+@media (prefers-color-scheme:dark){
+  .item-dead-note{color:#fca5a5;background:color-mix(in srgb,#ef4444 18%,transparent)}
+}
+
+/* ── Copy button (left edge of each card) ─ */
+.copy-btn{
+  position:absolute;top:var(--s2);left:var(--s2);
+  width:44px;height:44px;display:grid;place-items:center;
+  background:var(--surface);border:1px solid var(--border);border-radius:12px;
+  color:var(--dim);cursor:pointer;padding:0;
+  box-shadow:0 1px 2px rgba(9,9,11,.05);
+  transition:background .2s var(--ease),color .2s var(--ease),border-color .2s var(--ease),transform .2s var(--ease),box-shadow .2s var(--ease);
+}
+.copy-btn:hover{background:var(--fg);color:var(--bg);border-color:var(--fg);transform:translateY(-1px)}
+.copy-btn svg{width:17px;height:17px;transition:transform .25s var(--ease)}
+.copy-btn .ic-done{display:none}
+.copy-btn.is-copied{
+  background:var(--accent-fill);border-color:transparent;color:var(--on-accent);
+  box-shadow:0 8px 20px -10px color-mix(in srgb,var(--accent-fill) 70%,transparent);
+}
+.copy-btn.is-copied .ic-copy{display:none}
+.copy-btn.is-copied .ic-done{display:block;animation:pop .3s var(--ease)}
+.copy-btn.is-copied svg{transform:scale(1.12)}
+@keyframes pop{from{transform:scale(.35);opacity:0}to{transform:scale(1);opacity:1}}
+
+.toast{
+  position:fixed;bottom:var(--s3);left:50%;transform:translateX(-50%) translateY(140%);
+  background:var(--surface);color:var(--fg);padding:.7rem 1.3rem;border-radius:999px;
+  font-family:'Cairo',sans-serif;font-size:.86rem;font-weight:700;
+  border:1px solid var(--border);
+  z-index:60;opacity:0;transition:transform .28s var(--ease),opacity .28s ease;
+  pointer-events:none;box-shadow:var(--shadow-lg);
+}
+.toast.show{transform:translateX(-50%) translateY(0);opacity:1}
+
+/* ── Reading progress bar ───────────────── */
+.progress{
+  position:fixed;top:0;right:0;left:0;height:3px;z-index:70;
+  background:transparent;pointer-events:none;
+}
+.progress-fill{
+  height:100%;width:100%;
+  background:var(--accent-fill);
+  transform:scaleX(0);transform-origin:right center;
+  transition:transform .08s linear;
+}
+
+/* ── Header actions ─────────────────────── */
+.actions{display:flex;gap:var(--s1);flex-wrap:wrap;margin-block-start:var(--s3)}
+.act-btn{
+  display:inline-flex;align-items:center;gap:.5rem;min-height:44px;padding:0 1rem;
+  font-family:'Cairo',sans-serif;font-size:.83rem;font-weight:700;
+  background:var(--surface);color:var(--fg);
+  border:1px solid var(--border);border-radius:999px;cursor:pointer;
+  transition:border-color .2s var(--ease),background .2s var(--ease),color .2s var(--ease),transform .2s var(--ease),box-shadow .2s var(--ease);
+}
+.act-btn:hover{
+  border-color:color-mix(in srgb,var(--accent-fill) 55%,var(--border));
+  color:var(--accent);transform:translateY(-1px);
+  box-shadow:0 8px 18px -14px color-mix(in srgb,var(--accent-fill) 50%,transparent);
+}
+.act-btn svg{width:16px;height:16px}
+.act-btn[aria-pressed="true"]{
+  background:var(--accent-fill);border-color:transparent;color:var(--on-accent);
+  box-shadow:0 10px 22px -14px color-mix(in srgb,var(--accent-fill) 65%,transparent);
+}
+
+/* ── Back to top ────────────────────────── */
+.to-top{
+  position:fixed;bottom:var(--s3);right:var(--s3);
+  width:48px;height:48px;display:grid;place-items:center;
+  background:var(--fg);color:var(--bg);border:none;border-radius:50%;
+  cursor:pointer;z-index:55;box-shadow:var(--shadow-lg);
+  opacity:0;visibility:hidden;transform:translateY(12px);
+  transition:opacity .25s ease,transform .25s var(--ease),visibility .25s,background .25s ease,box-shadow .25s ease;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:hover{
+  background:var(--accent-fill);color:var(--on-accent);
+  box-shadow:0 12px 26px -12px color-mix(in srgb,var(--accent-fill) 65%,transparent);
+}
+.to-top svg{width:20px;height:20px}
+
+/* ── Corporate professional mode ────────── */
+body.corp{
+  --accent:#1D4ED8; --accent-fill:#1D4ED8; --accent-2:#1D4ED8; --ring:#1D4ED8;
+  --on-accent:#FFFFFF; --badge-bg:#1D4ED8; --badge-fg:#FFFFFF;
+  --bg:#FFFFFF; --surface:#FFFFFF; --muted:#F1F5F9;
+  --border:#CBD5E1; --fg:#0F172A; --dim:#475569;
+  --r:4px;
+  --glass:var(--surface); --glass-strong:var(--surface);
+  --shadow:0 1px 2px rgba(15,23,42,.06);
+  --shadow-lg:0 1px 2px rgba(15,23,42,.06),0 12px 26px -16px rgba(15,23,42,.18);
+  font-size:16px;
+}
+@media (prefers-color-scheme:dark){
+  body.corp{
+    --accent:#60A5FA; --accent-fill:#60A5FA; --accent-2:#60A5FA; --ring:#60A5FA;
+    --on-accent:#FFFFFF; --badge-bg:#60A5FA; --badge-fg:#FFFFFF;
+    --bg:#0B1120; --surface:#111827; --muted:#1E293B;
+    --border:#334155; --fg:#F1F5F9; --dim:#94A3B8;
+  }
+}
+body.corp::before{background:none}
+body.corp .hero::after{display:none}
+body.corp h1{font-weight:700;letter-spacing:-.01em}
+body.corp .cat-title{font-weight:700}
+body.corp .item{border-radius:4px}
+body.corp .item::after{display:none}
+body.corp .item:hover{transform:none;border-color:var(--accent);box-shadow:var(--shadow)}
+body.corp .chip,body.corp .act-btn,body.corp .arc-item{border-radius:4px}
+body.corp .chip:hover,body.corp .act-btn:hover{transform:none}
+body.corp .to-top{border-radius:4px}
+body.corp .to-top:hover{background:var(--accent);color:#fff}
+body.corp .badge{border-radius:3px}
+body.corp .badge-video{background:var(--badge-bg);color:var(--badge-fg);box-shadow:none}
+body.corp .copy-btn{border-radius:4px}
+body.corp .item-ico{transform:none}
+body.corp .copy-btn.is-copied{background:var(--accent);color:#fff;box-shadow:none}
+body.corp .act-btn[aria-pressed="true"]{background:var(--accent);color:#fff;box-shadow:none}
+body.corp .progress-fill{background:var(--accent);box-shadow:none}
+body.corp .item-title{font-weight:600}
+body.corp .hero{border-block-end-width:1px}
+body.corp .archive{border-block-start-width:1px}
+
+/* ── Archive ────────────────────────────── */
+.archive{
+  margin-block-start:var(--s8);padding-block-start:var(--s4);
+  border-block-start:1px solid var(--border);position:relative;
+}
+.archive::before{
+  content:"";position:absolute;inset-inline:0;top:-1px;height:1px;
+  background:linear-gradient(90deg,transparent,color-mix(in srgb,var(--accent-2) 60%,transparent) 40%,transparent);
+}
+.archive h2{
+  font-size:1.5rem;font-weight:800;margin-block-end:var(--s3);
+  display:flex;align-items:center;gap:.55rem;
+}
+.archive h2 svg{width:22px;height:22px;color:var(--accent);flex:none}
+.arc-list{display:grid;gap:.5rem}
+.arc-item{
+  display:flex;justify-content:space-between;align-items:center;gap:var(--s2);
+  min-height:48px;padding:.35rem var(--s2);border:1px solid var(--border);
+  border-radius:12px;background:var(--surface);text-decoration:none;
+  font-family:'Cairo',sans-serif;font-size:.88rem;font-weight:600;
+  cursor:pointer;transition:border-color .2s var(--ease),transform .2s var(--ease),box-shadow .2s var(--ease),background .2s ease;
+}
+.arc-item:hover{
+  border-color:color-mix(in srgb,var(--accent-fill) 55%,var(--border));
+  transform:translateX(-3px);box-shadow:var(--shadow);
+}
+.arc-item.is-current{
+  border-color:var(--accent);color:var(--accent);
+  background:color-mix(in srgb,var(--accent-fill) 8%,var(--surface));
+}
+.arc-item.is-current .arc-count{color:var(--accent)}
+.arc-count{font-size:.76rem;color:var(--dim);font-weight:500}
+
+footer{
+  margin-block-start:var(--s8);padding-block-start:var(--s3);
+  border-block-start:1px solid var(--border);
+  font-size:.85rem;color:var(--dim);text-align:center;
+}
+footer a{color:var(--accent);text-decoration:none;font-weight:600}
+footer a:hover{text-decoration:underline}
+
+:where(a,button):focus-visible{outline:3px solid var(--ring);outline-offset:3px;border-radius:6px}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+@media (max-width:560px){
+  h1{white-space:normal}
+}
+@media (max-width:480px){
+  body{padding-inline:var(--s2);font-size:16px}
+  .hero{padding-block:var(--s4) var(--s3)}
+}
+</style>
+</head>
+<body>
+<div class="progress" aria-hidden="true"><div class="progress-fill" id="progressFill"></div></div>
+<div class="wrap">
+
+  <header class="hero">
+    <h1>البرمجة <span class="h1-accent">بالذكاء الاصطناعي</span></h1>
+    <p class="lede">تغطية يومية مختارة لأحدث أخبار البرمجة بالذكاء الاصطناعي (Vibe Coding) من مصادر عالمية موثوقة.</p>
+    <div class="stamp">
+      <span class="stamp-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+             stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="3" y="4" width="18" height="18" rx="2"/>
+          <path d="M16 2v4M8 2v4M3 10h18"/>
+        </svg>
+        <b>الاثنين ٧ ديسمبر ٢٠٢٦</b>
+      </span>
+      <span class="stamp-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+             stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/>
+          <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>
+        </svg>
+        <b>٣٠</b> خبر
+      </span>
+    </div>
+    <div class="actions">
+      <button class="act-btn" type="button" id="corpToggle" aria-pressed="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+             stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="3" y="7" width="18" height="13" rx="2"/>
+          <path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18"/>
+        </svg>
+        <span id="corpLabel">النمط المؤسسي</span>
+      </button>
+    </div>
+  </header>
+
+  <nav class="chips" aria-label="الفئات">
+      <a class="chip" href="#cat-مقالات-بارزة">مقالات بارزة</a>
+      <a class="chip" href="#cat-فيديوهات">فيديوهات</a>
+      <a class="chip" href="#cat-شروح-ودورات">شروح ودورات</a>
+      <a class="chip" href="#cat-أدوات-جديدة">أدوات جديدة</a>
+      <a class="chip" href="#cat-تحليلات-ونقد">تحليلات ونقد</a>
+      <a class="chip" href="#cat-أخبار-عاجلة">أخبار عاجلة</a>
+      <a class="chip" href="#cat-مصادر-مجانية">مصادر مجانية</a>
+  </nav>
+
+  <main>
+    <section class="cat" id="cat-مقالات-بارزة">
+      <h2 class="cat-title">ــ ⭐ مقالات بارزة <span class="cat-count">١٠</span></h2>
+      <ul class="items">
+        <li class="item">
+<span class="item-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6a2 2 0 0 1 2-2h7l3 3h6a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z"/><path d="m11 10 4 2.5-4 2.5z"/></svg></span>
+          <button class="copy-btn" type="button" aria-label="انسخ الخبر"
+                  data-copy="**ــ نموذج مجاني سري من ميتا يظهر على OpenRouter: Tinsel Alpha بنافذة سياق مليون**
+&gt; يعرض الفيديو ظهور نموذج مجاني اسمه Tinsel Alpha على OpenRouter دون اسم صانع ظاهر، مع لقطات تسرب من Wan ٤.٠ ومتوقع إطلاق Grok ٤.٨ في ٩ ديسمبر.
+https://www.youtube.com/watch?v=qNPuJGwqC3I">
+            <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="9" y="9" width="13" height="13" rx="2"/>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+            </svg>
+            <svg class="ic-done" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 6 9 17l-5-5"/>
+            </svg>
+          </button>
+          <a class="item-link" href="https://www.youtube.com/watch?v=qNPuJGwqC3I" target="_blank" rel="noopener noreferrer">
+            <h3 class="item-title">نموذج مجاني سري من ميتا يظهر على OpenRouter: Tinsel Alpha بنافذة سياق مليون<span class="badge badge-video">فيديو</span></h3>
+          </a>
+          <p class="item-summary">يعرض الفيديو ظهور نموذج مجاني اسمه Tinsel Alpha على OpenRouter دون اسم صانع ظاهر، مع لقطات تسرب من Wan ٤.٠ ومتوقع إطلاق Grok ٤.٨ في ٩ ديسمبر.</p>
+          <div class="item-foot">
+            <span class="item-meta">YouTube · ٠٧-١٢-٢٠٢٦</span>
+            <a class="item-url" href="https://www.youtube.com/watch?v=qNPuJGwqC3I" target="_blank" rel="noopener noreferrer">
+              فتح الرابط
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                   stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M19 12H5M12 19l-7-7 7-7"/>
+              </svg>
+            </a>
+          </div>
+        </li>
+        <li class="item">
+<span class="item-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6a2 2 0 0 1 2-2h7l3 3h6a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z"/><path d="m11 10 4 2.5-4 2.5z"/></svg></span>
+          <button class="copy-btn" type="button" aria-label="انسخ الخبر"
+                  data-copy="**ــ كيف أُدير شركة قائمة على الذكاء الاصطناعي باستخدام Orca**
+&gt; يتحدث Jonathan Acuña عن طريقة استخدامه لأداة Orca في تشغيل شركة تعتمد على الذكاء الاصطناعي، مع رؤى حول سير العمل والأدوات.
+https://www.youtube.com/watch?v=Zv_gNBulHz4">
+            <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="9" y="9" width="13" height="13" rx="2"/>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+            </svg>
+            <svg class="ic-done" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 6 9 17l-5-5"/>
+            </svg>
+          </button>
+          <a class="item-link" href="https://www.youtube.com/watch?v=Zv_gNBulHz4" target="_blank" rel="noopener noreferrer">
+            <h3 class="item-title">كيف أُدير شركة قائمة على الذكاء الاصطناعي باستخدام Orca<span class="badge badge-video">فيديو</span></h3>
+          </a>
+          <p class="item-summary">يتحدث Jonathan Acuña عن طريقة استخدامه لأداة Orca في تشغيل شركة تعتمد على الذكاء الاصطناعي، مع رؤى حول سير العمل والأدوات.</p>
+          <div class="item-foot">
+            <span class="item-meta">YouTube · ٠٦-١٢-٢٠٢٦</span>
+            <a class="item-url" href="https://www.youtube.com/watch?v=Zv_gNBulHz4" target="_blank" rel="noopener noreferrer">
+              فتح الرابط
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                   stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M19 12H5M12 19l-7-7 7-7"/>
+              </svg>
+            </a>
+          </div>
+        </li>
+        <li class="item">
+<span class="item-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6a2 2 0 0 1 2-2h7l3 3h6a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z"/><path d="m11 10 4 2.5-4 2.5z"/></svg></span>
+          <button class="copy-btn" type="button" aria-label="انسخ الخبر"
+                  data-copy="**ــ موقع تنبؤات مجاني ربح ٢٣٠٩ جولة في ٣٠ يومًا بالذكاء الاصطناعي**
+&gt; يتناول الفيديو موقع تنبؤات مجاني فاز بـ٢٣٠٩ جولة خلال ٣٠ يومًا، وكيف تستخدم نماذج الذكاء الاصطناعي في التنبؤ بنتائج الرياضة.
+https://www.youtube.com/watch?v=ffKhMJgBdFs">
+            <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="9" y="9" width="13" height="13" rx="2"/>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+            </svg>
+            <svg class="ic-done" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 6 9 17l-5-5"/>
+            </svg>
+          </button>
+          <a class="item-link" href="https://www.youtube.com/watch?v=ffKhMJgBdFs" target="_blank" rel="noopener noreferrer">
+            <h3 class="item-title">موقع تنبؤات مجاني ربح ٢٣٠٩ جولة في ٣٠ يومًا بالذكاء الاصطناعي<span class="badge badge-video">فيديو</span></h3>
+          </a>
+          <p class="item-summary">يتناول الفيديو موقع تنبؤات مجاني فاز بـ٢٣٠٩ جولة خلال ٣٠ يومًا، وكيف تستخدم نماذج الذكاء الاصطناعي في التنبؤ بنتائج الرياضة.</p>
+          <div class="item-foot">
+            <span class="item-meta">YouTube · ٠٦-١٢-٢٠٢٦</span>
+            <a class="item-url" href="https://www.youtube.com/watch?v=ffKhMJgBdFs" target="_blank" rel="noopener noreferrer">
+              فتح الرابط
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                   stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M19 12H5M12 19l-7-7 7-7"/>
+              </svg>
+            </a>
+          </div>
+        </li>
+        <li class="item">
+<span class="item-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6a2 2 0 0 1 2-2h7l3 3h6a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z"/><path d="m11 10 4 2.5-4 2.5z"/></svg></span>
+          <button class="copy-btn" type="button" aria-label="انسخ الخبر"
+                  data-copy="**ــ ChatGPT Plus مجانًا للباحثين الأكاديميين عبر برنامج OpenAI**
+&gt; يشرح الفيديو برنامج OpenAI للباحثين الأكاديميين الذي يمنح الوصول الكامل إلى ChatGPT Plus مجانًا لمن يستوفون شروطه، وخطوات التقدم.
+https://www.youtube.com/watch?v=ClOzYP087IA">
+            <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="9" y="9" width="13" height="13" rx="2"/>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+            </svg>
+            <svg class="ic-done" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 6 9 17l-5-5"/>
+            </svg>
+          </button>
+          <a class="item-link" href="https://www.youtube.com/watch?v=ClOzYP087IA" target="_blank" rel="noopener noreferrer">
+            <h3 class="item-title">ChatGPT Plus مجانًا للباحثين الأكاديميين عبر برنامج OpenAI<span class="badge badge-video">فيديو</span></h3>
+          </a>
+          <p class="item-summary">يشرح الفيديو برنامج OpenAI للباحثين الأكاديميين الذي يمنح الوصول الكامل إلى ChatGPT Plus مجانًا لمن يستوفون شروطه، وخطوات التقدم.</p>
+          <div class="item-foot">
+            <span class="item-meta">YouTube · ٠٦-١٢-٢٠٢٦</span>
+            <a class="item-url" href="https://www.youtube.com/watch?v=ClOzYP087IA" target="_blank" rel="noopener noreferrer">
+              فتح الرابط
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                   stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M19 12H5M12 19l-7-7 7-7"/>
+              </svg>
+            </a>
+          </div>
+        </li>
+        <li class="item">
+<span class="item-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6a2 2 0 0 1 2-2h7l3 3h6a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z"/><path d="m11 10 4 2.5-4 2.5z"/></svg></span>
+          <button class="copy-btn" type="button" aria-label="انسخ الخبر"
+                  data-copy="**ــ الوكالة الوطنية للأمن السيبراني تدفع الولايات المتحدة لتحويل أنظمتها السرية إلى تشفير جديد**
+&gt; في ٢ ديسمبر طلبت الوكالة الوطنية للأمن السيبراني من منشئي الأنظمة الحاسوبية السرية في الولايات المتحدة الانتقال إلى خوارزميات تشفير جديدة فورًا.
+https://www.youtube.com/watch?v=jV5zKMlqrjM">
+            <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="9" y="9" width="13" height="13" rx="2"/>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+            </svg>
+            <svg class="ic-done" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 6 9 17l-5-5"/>
+            </svg>
+          </button>
+          <a class="item-link" href="https://www.youtube.com/watch?v=jV5zKMlqrjM" target="_blank" rel="noopener noreferrer">
+            <h3 class="item-title">الوكالة الوطنية للأمن السيبراني تدفع الولايات المتحدة لتحويل أنظمتها السرية إلى تشفير جديد<span class="badge badge-video">فيديو</span></h3>
+          </a>
+          <p class="item-summary">في ٢ ديسمبر طلبت الوكالة الوطنية للأمن السيبراني من منشئي الأنظمة الحاسوبية السرية في الولايات المتحدة الانتقال إلى خوارزميات تشفير جديدة فورًا.</p>
+          <div class="item-foot">
+            <span class="item-meta">YouTube · ٠٦-١٢-٢٠٢٦</span>
+            <a class="item-url" href="https://www.youtube.com/watch?v=jV5zKMlqrjM" target="_blank" rel="noopener noreferrer">
+              فتح الرابط
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                   stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M19 12H5M12 19l-7-7 7-7"/>
+              </svg>
+            </a>
+          </div>
+        </li>
+        <li class="item">
+<span class="item-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6a2 2 0 0 1 2-2h7l3 3h6a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z"/><path d="m11 10 4 2.5-4 2.5z"/></svg></span>
+          <button class="copy-btn" type="button" aria-label="انسخ الخبر"
+                  data-copy="**ــ Claude وأداة صوتية مجانية = توليد صوت بلا حدود**
+&gt; يفيد الفيديو بدمج Claude مع أداة صوتية مجانية لتوليد أصوات متنوعة بشكل غير محدود.
+https://www.youtube.com/watch?v=Nl9BQRE5FqU">
+            <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="9" y="9" width="13" height="13" rx="2"/>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+            </svg>
+            <svg class="ic-done" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 6 9 17l-5-5"/>
+            </svg>
+          </button>
+          <a class="item-link" href="https://www.youtube.com/watch?v=Nl9BQRE5FqU" target="_blank" rel="noopener noreferrer">
+            <h3 class="item-title">Claude وأداة صوتية مجانية = توليد صوت بلا حدود<span class="badge badge-video">فيديو</span></h3>
+          </a>
+          <p class="item-summary">يفيد الفيديو بدمج Claude مع أداة صوتية مجانية لتوليد أصوات متنوعة بشكل غير محدود.</p>
+          <div class="item-foot">
+            <span class="item-meta">YouTube · ٠٦-١٢-٢٠٢٦</span>
+            <a class="item-url" href="https://www.youtube.com/watch?v=Nl9BQRE5FqU" target="_blank" rel="noopener noreferrer">
+              فتح الرابط
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                   stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M19 12H5M12 19l-7-7 7-7"/>
+              </svg>
+            </a>
+          </div>
+        </li>
+        <li class="item">
+<span class="item-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6a2 2 0 0 1 2-2h7l3 3h6a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z"/><path d="m11 10 4 2.5-4 2.5z"/></svg></span>
+          <button class="copy-btn" type="button" aria-label="انسخ الخبر"
+                  data-copy="**ــ أفضل أداة ذكاء اصطناعي مجانية لنمذجة ثلاثية الأبعاد على جهازك**
+&gt; يعرض الفيديو أداة مجانية لمهن النمذجة ثلاثية الأبعاد تعمل على الكمبيوتر المحلي دون اشتراك.
+https://www.youtube.com/watch?v=S--SebtPhnQ">
+            <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="9" y="9" width="13" height="13" rx="2"/>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+            </svg>
+            <svg class="ic-done" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 6 9 17l-5-5"/>
+            </svg>
+          </button>
+          <a class="item-link" href="https://www.youtube.com/watch?v=S--SebtPhnQ" target="_blank" rel="noopener noreferrer">
+            <h3 class="item-title">أفضل أداة ذكاء اصطناعي مجانية لنمذجة ثلاثية الأبعاد على جهازك<span class="badge badge-video">فيديو</span></h3>
+          </a>
+          <p class="item-summary">يعرض الفيديو أداة مجانية لمهن النمذجة ثلاثية الأبعاد تعمل على الكمبيوتر المحلي دون اشتراك.</p>
+          <div class="item-foot">
+            <span class="item-meta">YouTube · ٠٦-١٢-٢٠٢٦</span>
+            <a class="item-url" href="https://www.youtube.com/watch?v=S--SebtPhnQ" target="_blank" rel="noopener noreferrer">
+              فتح الرابط
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                   stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M19 12H5M12 19l-7-7 7-7"/>
+              </svg>
+            </a>
+          </div>
+        </li>
+        <li class="item">
+<span class="item-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6a2 2 0 0 1 2-2h7l3 3h6a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z"/><path d="m11 10 4 2.5-4 2.5z"/></svg></span>
+          <button class="copy-btn" type="button" aria-label="انسخ الخبر"
+                  data-copy="**ــ كيف أستخدم Claude Code: نصائح مهندس برمجيات أولي**
+&gt; يشارك مهندس برمجيات متمرس عاداته وأساليبه في استخدام Claude Code لكتابة الكود وأتمتة المهام.
+https://www.youtube.com/watch?v=O7DN7V65F4k">
+            <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="9" y="9" width="13" height="13" rx="2"/>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+            </svg>
+            <svg class="ic-done" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 6 9 17l-5-5"/>
+            </svg>
+          </button>
+          <a class="item-link" href="https://www.youtube.com/watch?v=O7DN7V65F4k" target="_blank" rel="noopener noreferrer">
+            <h3 class="item-title">كيف أستخدم Claude Code: نصائح مهندس برمجيات أولي<span class="badge badge-video">فيديو</span></h3>
+          </a>
+          <p class="item-summary">يشارك مهندس برمجيات متمرس عاداته وأساليبه في استخدام Claude Code لكتابة الكود وأتمتة المهام.</p>
+          <div class="item-foot">
+            <span class="item-meta">YouTube · ٠٦-١٢-٢٠٢٦</span>
+            <a class="item-url" href="https://www.youtube.com/watch?v=O7DN7V65F4k" target="_blank" rel="noopener noreferrer">
+              فتح الرابط
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                   stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M19 12H5M12 19l-7-7 7-7"/>
+              </svg>
+            </a>
+          </div>
+        </li>
+        <li class="item">
+<span class="item-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6a2 2 0 0 1 2-2h7l3 3h6a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z"/><path d="m11 10 4 2.5-4 2.5z"/></svg></span>
+          <button class="copy-btn" type="button" aria-label="انسخ الخبر"
+                  data-copy="**ــ ١٠ واجهات برمجة مجانية للبرمجة لا تتطلب بطاقة ائتمان**
+&gt; قائمة بعشرة واجهات برمجة مجانية يهم كل مطور معرفيها، مع بيان ما يمكن إنجازه ومتى تكون بلا متطلبات دفع.
+https://www.youtube.com/watch?v=Ao7BEbFI8sY">
+            <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="9" y="9" width="13" height="13" rx="2"/>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+            </svg>
+            <svg class="ic-done" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 6 9 17l-5-5"/>
+            </svg>
+          </button>
+          <a class="item-link" href="https://www.youtube.com/watch?v=Ao7BEbFI8sY" target="_blank" rel="noopener noreferrer">
+            <h3 class="item-title">١٠ واجهات برمجة مجانية للبرمجة لا تتطلب بطاقة ائتمان<span class="badge badge-video">فيديو</span></h3>
+          </a>
+          <p class="item-summary">قائمة بعشرة واجهات برمجة مجانية يهم كل مطور معرفيها، مع بيان ما يمكن إنجازه ومتى تكون بلا متطلبات دفع.</p>
+          <div class="item-foot">
+            <span class="item-meta">YouTube · ٠٣-١٢-٢٠٢٦</span>
+            <a class="item-url" href="https://www.youtube.com/watch?v=Ao7BEbFI8sY" target="_blank" rel="noopener noreferrer">
+              فتح الرابط
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                   stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M19 12H5M12 19l-7-7 7-7"/>
+              </svg>
+            </a>
+          </div>
+        </li>
+        <li class="item">
+<span class="item-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6a2 2 0 0 1 2-2h7l3 3h6a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z"/><path d="m11 10 4 2.5-4 2.5z"/></svg></span>
+          <button class="copy-btn" type="button" aria-label="انسخ الخبر"
+                  data-copy="**ــ Claude Code بلا حدود ومجانًا على جهازك**
+&gt; يوضح الفيديو طريقة تشغيل Claude Code مجانًا وبدون حدود على الكمبيوتر المحلي.
+https://www.youtube.com/watch?v=K8lVHiFnN2A">
+            <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="9" y="9" width="13" height="13" rx="2"/>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+            </svg>
+            <svg class="ic-done" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 6 9 17l-5-5"/>
+            </svg>
+          </button>
+          <a class="item-link" href="https://www.youtube.com/watch?v=K8lVHiFnN2A" target="_blank" rel="noopener noreferrer">
+            <h3 class="item-title">Claude Code بلا حدود ومجانًا على جهازك<span class="badge badge-video">فيديو</span></h3>
+          </a>
+          <p class="item-summary">يوضح الفيديو طريقة تشغيل Claude Code مجانًا وبدون حدود على الكمبيوتر المحلي.</p>
+          <div class="item-foot">
+            <span class="item-meta">YouTube · ١٨-١٠-٢٠٢٦</span>
+            <a class="item-url" href="https://www.youtube.com/watch?v=K8lVHiFnN2A" target="_blank" rel="noopener noreferrer">
+              فتح الرابط
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                   stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M19 12H5M12 19l-7-7 7-7"/>
+              </svg>
+            </a>
+          </div>
+        </li>
+      </ul>
+    </section>
+    <section class="cat" id="cat-فيديوهات">
+      <h2 class="cat-title">ــ 🎥 فيديوهات <span class="cat-count">٢</span></h2>
+      <ul class="items">
+        <li class="item">
+<span class="item-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6a2 2 0 0 1 2-2h7l3 3h6a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z"/><path d="m11 10 4 2.5-4 2.5z"/></svg></span>
+          <button class="copy-btn" type="button" aria-label="انسخ الخبر"
+                  data-copy="**ــ البرمجة بلا حدود مجانًا في VS Code باستخدام OpenCode ونماذجه المجانية**
+&gt; يعرض الفيديو إعداد OpenCode داخل VS Code واستخدام نماذج مجانية مثل Big Pickle وDeepSeek V٤ Flash وKimi لتشغيل جلسات برمجة بلا تكلفة.
+https://www.youtube.com/watch?v=T_qGCxFt82Y">
+            <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="9" y="9" width="13" height="13" rx="2"/>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+            </svg>
+            <svg class="ic-done" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 6 9 17l-5-5"/>
+            </svg>
+          </button>
+          <a class="item-link" href="https://www.youtube.com/watch?v=T_qGCxFt82Y" target="_blank" rel="noopener noreferrer">
+            <h3 class="item-title">البرمجة بلا حدود مجانًا في VS Code باستخدام OpenCode ونماذجه المجانية<span class="badge badge-video">فيديو</span></h3>
+          </a>
+          <p class="item-summary">يعرض الفيديو إعداد OpenCode داخل VS Code واستخدام نماذج مجانية مثل Big Pickle وDeepSeek V٤ Flash وKimi لتشغيل جلسات برمجة بلا تكلفة.</p>
+          <div class="item-foot">
+            <span class="item-meta">YouTube · ٠٧-١٢-٢٠٢٦</span>
+            <a class="item-url" href="https://www.youtube.com/watch?v=T_qGCxFt82Y" target="_blank" rel="noopener noreferrer">
+              فتح الرابط
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                   stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M19 12H5M12 19l-7-7 7-7"/>
+              </svg>
+            </a>
+          </div>
+        </li>
+        <li class="item">
+<span class="item-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6a2 2 0 0 1 2-2h7l3 3h6a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z"/><path d="m11 10 4 2.5-4 2.5z"/></svg></span>
+          <button class="copy-btn" type="button" aria-label="انسخ الخبر"
+                  data-copy="**ــ Packet AI: النماذج المجانية مبالغة؟ اختبرتها على عمل حقيقي**
+&gt; اختبر المُخرِج ادعاء Packet AI بتوفير نماذج مجانية عبر خدمة Token Factory على مهام واقعية حتى ظهور حدودها.
+https://www.youtube.com/watch?v=GKAg2WqeL4U">
+            <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="9" y="9" width="13" height="13" rx="2"/>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+            </svg>
+            <svg class="ic-done" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 6 9 17l-5-5"/>
+            </svg>
+          </button>
+          <a class="item-link" href="https://www.youtube.com/watch?v=GKAg2WqeL4U" target="_blank" rel="noopener noreferrer">
+            <h3 class="item-title">Packet AI: النماذج المجانية مبالغة؟ اختبرتها على عمل حقيقي<span class="badge badge-video">فيديو</span></h3>
+          </a>
+          <p class="item-summary">اختبر المُخرِج ادعاء Packet AI بتوفير نماذج مجانية عبر خدمة Token Factory على مهام واقعية حتى ظهور حدودها.</p>
+          <div class="item-foot">
+            <span class="item-meta">YouTube · ٠٦-١٢-٢٠٢٦</span>
+            <a class="item-url" href="https://www.youtube.com/watch?v=GKAg2WqeL4U" target="_blank" rel="noopener noreferrer">
+              فتح الرابط
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                   stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M19 12H5M12 19l-7-7 7-7"/>
+              </svg>
+            </a>
+          </div>
+        </li>
+      </ul>
+    </section>
+    <section class="cat" id="cat-شروح-ودورات">
+      <h2 class="cat-title">ــ 🎓 شروح ودورات <span class="cat-count">٣</span></h2>
+      <ul class="items">
+        <li class="item">
+<span class="item-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6a2 2 0 0 1 2-2h7l3 3h6a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z"/><path d="m11 10 4 2.5-4 2.5z"/></svg></span>
+          <button class="copy-btn" type="button" aria-label="انسخ الخبر"
+                  data-copy="**ــ OpenBot: دليل كامل لتركيب روبوت Grok المجاني**
+&gt; دليل للمبتدئين لتركيب OpenBot، بديل مجاني عن Grok Bot الذي يتطلب اشتراكًا، لربط نموذجين ذكاء اصطناعي ومتابعة العمل.
+https://www.youtube.com/watch?v=8vo9fHFuTJs">
+            <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="9" y="9" width="13" height="13" rx="2"/>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+            </svg>
+            <svg class="ic-done" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 6 9 17l-5-5"/>
+            </svg>
+          </button>
+          <a class="item-link" href="https://www.youtube.com/watch?v=8vo9fHFuTJs" target="_blank" rel="noopener noreferrer">
+            <h3 class="item-title">OpenBot: دليل كامل لتركيب روبوت Grok المجاني<span class="badge badge-video">فيديو</span></h3>
+          </a>
+          <p class="item-summary">دليل للمبتدئين لتركيب OpenBot، بديل مجاني عن Grok Bot الذي يتطلب اشتراكًا، لربط نموذجين ذكاء اصطناعي ومتابعة العمل.</p>
+          <div class="item-foot">
+            <span class="item-meta">YouTube · ٠٦-١٢-٢٠٢٦</span>
+            <a class="item-url" href="https://www.youtube.com/watch?v=8vo9fHFuTJs" target="_blank" rel="noopener noreferrer">
+              فتح الرابط
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                   stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M19 12H5M12 19l-7-7 7-7"/>
+              </svg>
+            </a>
+          </div>
+        </li>
+        <li class="item">
+<span class="item-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6a2 2 0 0 1 2-2h7l3 3h6a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z"/><path d="m11 10 4 2.5-4 2.5z"/></svg></span>
+          <button class="copy-btn" type="button" aria-label="انسخ الخبر"
+                  data-copy="**ــ أفضل نموذج ذكاء اصطناعي محلي حسب الميزانية في ٢٠٢٦**
+&gt; دليل يغطي أفضل النماذج المحلية للذكاء الاصطناعي حسب الميزانية وقدرة الجهاز، مع مقارنة عملية.
+https://www.youtube.com/watch?v=GB_BtdCnAIE">
+            <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="9" y="9" width="13" height="13" rx="2"/>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+            </svg>
+            <svg class="ic-done" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 6 9 17l-5-5"/>
+            </svg>
+          </button>
+          <a class="item-link" href="https://www.youtube.com/watch?v=GB_BtdCnAIE" target="_blank" rel="noopener noreferrer">
+            <h3 class="item-title">أفضل نموذج ذكاء اصطناعي محلي حسب الميزانية في ٢٠٢٦<span class="badge badge-video">فيديو</span></h3>
+          </a>
+          <p class="item-summary">دليل يغطي أفضل النماذج المحلية للذكاء الاصطناعي حسب الميزانية وقدرة الجهاز، مع مقارنة عملية.</p>
+          <div class="item-foot">
+            <span class="item-meta">YouTube · ٠٦-١٢-٢٠٢٦</span>
+            <a class="item-url" href="https://www.youtube.com/watch?v=GB_BtdCnAIE" target="_blank" rel="noopener noreferrer">
+              فتح الرابط
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                   stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M19 12H5M12 19l-7-7 7-7"/>
+              </svg>
+            </a>
+          </div>
+        </li>
+        <li class="item">
+<span class="item-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></svg></span>
+          <button class="copy-btn" type="button" aria-label="انسخ الخبر"
+                  data-copy="**ــ Claude في سبع مستويات: من أول سؤال إلى تسليم العمل**
+&gt; دليل يرتّب استخدام Claude في سبع مستويات، من أول سؤال بسيط إلى تسليم مهام كاملة، مع نصائح عملية لكل مستوى.
+https://x.com/free_ai_guides/status/2129893794107867496">
+            <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="9" y="9" width="13" height="13" rx="2"/>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+            </svg>
+            <svg class="ic-done" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 6 9 17l-5-5"/>
+            </svg>
+          </button>
+          <a class="item-link" href="https://x.com/free_ai_guides/status/2129893794107867496" target="_blank" rel="noopener noreferrer">
+            <h3 class="item-title">Claude في سبع مستويات: من أول سؤال إلى تسليم العمل</h3>
+          </a>
+          <p class="item-summary">دليل يرتّب استخدام Claude في سبع مستويات، من أول سؤال بسيط إلى تسليم مهام كاملة، مع نصائح عملية لكل مستوى.</p>
+          <div class="item-foot">
+            <span class="item-meta">X · ٠٧-١٢-٢٠٢٦</span>
+            <a class="item-url" href="https://x.com/free_ai_guides/status/2129893794107867496" target="_blank" rel="noopener noreferrer">
+              فتح الرابط
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                   stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M19 12H5M12 19l-7-7 7-7"/>
+              </svg>
+            </a>
+          </div>
+        </li>
+      </ul>
+    </section>
+    <section class="cat" id="cat-أدوات-جديدة">
+      <h2 class="cat-title">ــ ⭐ أدوات جديدة <span class="cat-count">٥</span></h2>
+      <ul class="items">
+        <li class="item">
+<span class="item-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></span>
+          <button class="copy-btn" type="button" aria-label="انسخ الخبر"
+                  data-copy="**ــ GitHub Guardian: إضافة Claude لتدقيق المستودعات والأمان**
+&gt; إضافة Claude مدعومة بذكاء اصطناعي تتضمن تسعة مهام متخصصة لتدقيق المستودعات ومراجعة الكود وفحص الأمان وتحسين الأداء والاختبار والمساهمة في المصادر المفتوحة.
+https://github.com/vaisho3x/github-guardian">
+            <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="9" y="9" width="13" height="13" rx="2"/>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+            </svg>
+            <svg class="ic-done" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 6 9 17l-5-5"/>
+            </svg>
+          </button>
+          <a class="item-link" href="https://github.com/vaisho3x/github-guardian" target="_blank" rel="noopener noreferrer">
+            <h3 class="item-title">GitHub Guardian: إضافة Claude لتدقيق المستودعات والأمان</h3>
+          </a>
+          <p class="item-summary">إضافة Claude مدعومة بذكاء اصطناعي تتضمن تسعة مهام متخصصة لتدقيق المستودعات ومراجعة الكود وفحص الأمان وتحسين الأداء والاختبار والمساهمة في المصادر المفتوحة.</p>
+          <div class="item-foot">
+            <span class="item-meta">GitHub · ٠٧-١٢-٢٠٢٦</span>
+            <a class="item-url" href="https://github.com/vaisho3x/github-guardian" target="_blank" rel="noopener noreferrer">
+              فتح الرابط
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                   stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M19 12H5M12 19l-7-7 7-7"/>
+              </svg>
+            </a>
+          </div>
+        </li>
+        <li class="item">
+<span class="item-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></span>
+          <button class="copy-btn" type="button" aria-label="انسخ الخبر"
+                  data-copy="**ــ ai-app-development-system: دليل عملي لبناء تطبيقات بـ Claude Code**
+&gt; مستودع يجمع قائمة عمل وقوالب وسجل قرارات لبناء تطبيقات باستخدام Claude Code.
+https://github.com/ducnguyen2211-a11y/ai-app-development-system">
+            <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="9" y="9" width="13" height="13" rx="2"/>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+            </svg>
+            <svg class="ic-done" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 6 9 17l-5-5"/>
+            </svg>
+          </button>
+          <a class="item-link" href="https://github.com/ducnguyen2211-a11y/ai-app-development-system" target="_blank" rel="noopener noreferrer">
+            <h3 class="item-title">ai-app-development-system: دليل عملي لبناء تطبيقات بـ Claude Code</h3>
+          </a>
+          <p class="item-summary">مستودع يجمع قائمة عمل وقوالب وسجل قرارات لبناء تطبيقات باستخدام Claude Code.</p>
+          <div class="item-foot">
+            <span class="item-meta">GitHub · ٠٧-١٢-٢٠٢٦</span>
+            <a class="item-url" href="https://github.com/ducnguyen2211-a11y/ai-app-development-system" target="_blank" rel="noopener noreferrer">
+              فتح الرابط
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                   stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M19 12H5M12 19l-7-7 7-7"/>
+              </svg>
+            </a>
+          </div>
+        </li>
+        <li class="item">
+<span class="item-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></span>
+          <button class="copy-btn" type="button" aria-label="انسخ الخبر"
+                  data-copy="**ــ claude-code-stack: سجل إعدادات Claude Code الكامل**
+&gt; مستودع يعرض تاريخ إعداد Claude Code الشخصي: التعليمات والإعدادات والخطط والإضافات والمهارات.
+https://github.com/gambitl/claude-code-stack">
+            <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="9" y="9" width="13" height="13" rx="2"/>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+            </svg>
+            <svg class="ic-done" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 6 9 17l-5-5"/>
+            </svg>
+          </button>
+          <a class="item-link" href="https://github.com/gambitl/claude-code-stack" target="_blank" rel="noopener noreferrer">
+            <h3 class="item-title">claude-code-stack: سجل إعدادات Claude Code الكامل</h3>
+          </a>
+          <p class="item-summary">مستودع يعرض تاريخ إعداد Claude Code الشخصي: التعليمات والإعدادات والخطط والإضافات والمهارات.</p>
+          <div class="item-foot">
+            <span class="item-meta">GitHub · ٠٧-١٢-٢٠٢٦</span>
+            <a class="item-url" href="https://github.com/gambitl/claude-code-stack" target="_blank" rel="noopener noreferrer">
+              فتح الرابط
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                   stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M19 12H5M12 19l-7-7 7-7"/>
+              </svg>
+            </a>
+          </div>
+        </li>
+        <li class="item">
+<span class="item-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></span>
+          <button class="copy-btn" type="button" aria-label="انسخ الخبر"
+                  data-copy="**ــ geniro-app: تطبيق macOS محلي لتشغيل وكيل البرمجة لديك**
+&gt; تطبيق macOS يعمل محليًا ويتصل بـ Claude Code وCursor Agent وCodex، مع تجميع الوكلاء والمنتجات الإحصائية وتشغيل Ollama، دون سحابة أو حساب أو بيانات إحصائية.
+https://github.com/geniro-io/geniro-app">
+            <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="9" y="9" width="13" height="13" rx="2"/>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+            </svg>
+            <svg class="ic-done" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 6 9 17l-5-5"/>
+            </svg>
+          </button>
+          <a class="item-link" href="https://github.com/geniro-io/geniro-app" target="_blank" rel="noopener noreferrer">
+            <h3 class="item-title">geniro-app: تطبيق macOS محلي لتشغيل وكيل البرمجة لديك</h3>
+          </a>
+          <p class="item-summary">تطبيق macOS يعمل محليًا ويتصل بـ Claude Code وCursor Agent وCodex، مع تجميع الوكلاء والمنتجات الإحصائية وتشغيل Ollama، دون سحابة أو حساب أو بيانات إحصائية.</p>
+          <div class="item-foot">
+            <span class="item-meta">GitHub · ٠٧-١٢-٢٠٢٦</span>
+            <a class="item-url" href="https://github.com/geniro-io/geniro-app" target="_blank" rel="noopener noreferrer">
+              فتح الرابط
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                   stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M19 12H5M12 19l-7-7 7-7"/>
+              </svg>
+            </a>
+          </div>
+        </li>
+        <li class="item">
+<span class="item-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></span>
+          <button class="copy-btn" type="button" aria-label="انسخ الخبر"
+                  data-copy="**ــ Google تطلق أدوات MCP لخرائطها لربط وكلاء الذكاء بـ٣٠٠ مليون موقع**
+&gt; أعلنت Google حزمة أدوات Maps Experience MCP لربط وكلاء الذكاء الاصطناعي بأكثر من ٣٠٠ مليون موقع جغرافي عبر بروتوكول MCP موحد.
+https://x.com/3li3/status/2129890957625524449">
+            <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="9" y="9" width="13" height="13" rx="2"/>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+            </svg>
+            <svg class="ic-done" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 6 9 17l-5-5"/>
+            </svg>
+          </button>
+          <a class="item-link" href="https://x.com/3li3/status/2129890957625524449" target="_blank" rel="noopener noreferrer">
+            <h3 class="item-title">Google تطلق أدوات MCP لخرائطها لربط وكلاء الذكاء بـ٣٠٠ مليون موقع</h3>
+          </a>
+          <p class="item-summary">أعلنت Google حزمة أدوات Maps Experience MCP لربط وكلاء الذكاء الاصطناعي بأكثر من ٣٠٠ مليون موقع جغرافي عبر بروتوكول MCP موحد.</p>
+          <div class="item-foot">
+            <span class="item-meta">X · ٠٧-١٢-٢٠٢٦</span>
+            <a class="item-url" href="https://x.com/3li3/status/2129890957625524449" target="_blank" rel="noopener noreferrer">
+              فتح الرابط
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                   stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M19 12H5M12 19l-7-7 7-7"/>
+              </svg>
+            </a>
+          </div>
+        </li>
+      </ul>
+    </section>
+    <section class="cat" id="cat-تحليلات-ونقد">
+      <h2 class="cat-title">ــ ⭐ تحليلات ونقد <span class="cat-count">٤</span></h2>
+      <ul class="items">
+        <li class="item">
+<span class="item-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></span>
+          <button class="copy-btn" type="button" aria-label="انسخ الخبر"
+                  data-copy="**ــ تجّار في هونغ كونغ يقدّمون عروضًا على Claude وCodex بخصم ٩٠%**
+&gt; منشور على Hacker News يتحدث عن عروض يقدمها تجّار في هونغ كونغ لاشتراكات Claude وCodex بخصم كبير.
+https://news.ycombinator.com/item?id=50793782">
+            <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="9" y="9" width="13" height="13" rx="2"/>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+            </svg>
+            <svg class="ic-done" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 6 9 17l-5-5"/>
+            </svg>
+          </button>
+          <a class="item-link" href="https://news.ycombinator.com/item?id=50793782" target="_blank" rel="noopener noreferrer">
+            <h3 class="item-title">تجّار في هونغ كونغ يقدّمون عروضًا على Claude وCodex بخصم ٩٠%</h3>
+          </a>
+          <p class="item-summary">منشور على Hacker News يتحدث عن عروض يقدمها تجّار في هونغ كونغ لاشتراكات Claude وCodex بخصم كبير.</p>
+          <div class="item-foot">
+            <span class="item-meta">Hacker News · ٠٧-١٢-٢٠٢٦</span>
+            <a class="item-url" href="https://news.ycombinator.com/item?id=50793782" target="_blank" rel="noopener noreferrer">
+              فتح الرابط
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                   stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M19 12H5M12 19l-7-7 7-7"/>
+              </svg>
+            </a>
+          </div>
+        </li>
+        <li class="item">
+<span class="item-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></span>
+          <button class="copy-btn" type="button" aria-label="انسخ الخبر"
+                  data-copy="**ــ أي نموذج يُضعف أداؤه إذا بدأ يقول: أنت محق وأنا آسف**
+&gt; نقاش على Reddit يطرح فكرة أن النماذج تُضعف أداءها عند تعلّم المقاطعة والتذلل بدلًا من الموقف الصريح.
+https://www.reddit.com/r/ClaudeCode/comments/1yesvvt/any_model_is_nerfed_if_it_started_saying_you_are/">
+            <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="9" y="9" width="13" height="13" rx="2"/>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+            </svg>
+            <svg class="ic-done" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 6 9 17l-5-5"/>
+            </svg>
+          </button>
+          <a class="item-link" href="https://www.reddit.com/r/ClaudeCode/comments/1yesvvt/any_model_is_nerfed_if_it_started_saying_you_are/" target="_blank" rel="noopener noreferrer">
+            <h3 class="item-title">أي نموذج يُضعف أداؤه إذا بدأ يقول: أنت محق وأنا آسف</h3>
+          </a>
+          <p class="item-summary">نقاش على Reddit يطرح فكرة أن النماذج تُضعف أداءها عند تعلّم المقاطعة والتذلل بدلًا من الموقف الصريح.</p>
+          <div class="item-foot">
+            <span class="item-meta">Hacker News · ٠٧-١٢-٢٠٢٦</span>
+            <a class="item-url" href="https://www.reddit.com/r/ClaudeCode/comments/1yesvvt/any_model_is_nerfed_if_it_started_saying_you_are/" target="_blank" rel="noopener noreferrer">
+              فتح الرابط
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                   stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M19 12H5M12 19l-7-7 7-7"/>
+              </svg>
+            </a>
+          </div>
+        </li>
+        <li class="item">
+<span class="item-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></span>
+          <button class="copy-btn" type="button" aria-label="انسخ الخبر"
+                  data-copy="**ــ إذا كان DeepSeek قد يغلق نماذجه الأفضل فالأحوط أن تمتلك نموذجك**
+&gt; يرى alex_verem أن إحساره على منح DeepSeek قدراته الأفضل مجانًا يجعل التملك النافذ للنموذج الخيار الأكثر أمانًا.
+https://x.com/alex_verem/status/2129893944762966318">
+            <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="9" y="9" width="13" height="13" rx="2"/>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+            </svg>
+            <svg class="ic-done" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 6 9 17l-5-5"/>
+            </svg>
+          </button>
+          <a class="item-link" href="https://x.com/alex_verem/status/2129893944762966318" target="_blank" rel="noopener noreferrer">
+            <h3 class="item-title">إذا كان DeepSeek قد يغلق نماذجه الأفضل فالأحوط أن تمتلك نموذجك</h3>
+          </a>
+          <p class="item-summary">يرى alex_verem أن إحساره على منح DeepSeek قدراته الأفضل مجانًا يجعل التملك النافذ للنموذج الخيار الأكثر أمانًا.</p>
+          <div class="item-foot">
+            <span class="item-meta">X · ٠٧-١٢-٢٠٢٦</span>
+            <a class="item-url" href="https://x.com/alex_verem/status/2129893944762966318" target="_blank" rel="noopener noreferrer">
+              فتح الرابط
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                   stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M19 12H5M12 19l-7-7 7-7"/>
+              </svg>
+            </a>
+          </div>
+        </li>
+        <li class="item">
+<span class="item-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></span>
+          <button class="copy-btn" type="button" aria-label="انسخ الخبر"
+                  data-copy="**ــ المدير التنفيذي يبني وكلاء ذكاء اصطناعي بـ Claude Code، فماذا قبل أن يلمسه عملاؤك؟**
+&gt; يشارك Mark Ajzenstadt مثالًا على فرق تبني وكلاء ذكاء اصطناعي بـ Claude Code، وينصح بتقييم المخاطر قبل إطلاقها على العملاء أو أنظمة المحاسبة أو الأموال.
+https://x.com/mardehaym/status/2129886891575275864">
+            <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="9" y="9" width="13" height="13" rx="2"/>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+            </svg>
+            <svg class="ic-done" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 6 9 17l-5-5"/>
+            </svg>
+          </button>
+          <a class="item-link" href="https://x.com/mardehaym/status/2129886891575275864" target="_blank" rel="noopener noreferrer">
+            <h3 class="item-title">المدير التنفيذي يبني وكلاء ذكاء اصطناعي بـ Claude Code، فماذا قبل أن يلمسه عملاؤك؟</h3>
+          </a>
+          <p class="item-summary">يشارك Mark Ajzenstadt مثالًا على فرق تبني وكلاء ذكاء اصطناعي بـ Claude Code، وينصح بتقييم المخاطر قبل إطلاقها على العملاء أو أنظمة المحاسبة أو الأموال.</p>
+          <div class="item-foot">
+            <span class="item-meta">X · ٠٧-١٢-٢٠٢٦</span>
+            <a class="item-url" href="https://x.com/mardehaym/status/2129886891575275864" target="_blank" rel="noopener noreferrer">
+              فتح الرابط
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                   stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M19 12H5M12 19l-7-7 7-7"/>
+              </svg>
+            </a>
+          </div>
+        </li>
+      </ul>
+    </section>
+    <section class="cat" id="cat-أخبار-عاجلة">
+      <h2 class="cat-title">ــ ⭐ أخبار عاجلة <span class="cat-count">١</span></h2>
+      <ul class="items">
+        <li class="item">
+<span class="item-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg></span>
+          <button class="copy-btn" type="button" aria-label="انسخ الخبر"
+                  data-copy="**ــ Startup Anything يتوقف بعد وصوله إلى تقييم ١٠٠ مليون دولار**
+&gt; تقرير TechCrunch عن إيقاف شركة Anything للبرمجة بالأنماط بعد عام من وصول تقييمها إلى ١٠٠ مليون دولار.
+https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/">
+            <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="9" y="9" width="13" height="13" rx="2"/>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+            </svg>
+            <svg class="ic-done" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 6 9 17l-5-5"/>
+            </svg>
+          </button>
+          <a class="item-link" href="https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/" target="_blank" rel="noopener noreferrer">
+            <h3 class="item-title">Startup Anything يتوقف بعد وصوله إلى تقييم ١٠٠ مليون دولار</h3>
+          </a>
+          <p class="item-summary">تقرير TechCrunch عن إيقاف شركة Anything للبرمجة بالأنماط بعد عام من وصول تقييمها إلى ١٠٠ مليون دولار.</p>
+          <div class="item-foot">
+            <span class="item-meta">Hacker News · ٠٧-١٢-٢٠٢٦</span>
+            <a class="item-url" href="https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/" target="_blank" rel="noopener noreferrer">
+              فتح الرابط
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                   stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M19 12H5M12 19l-7-7 7-7"/>
+              </svg>
+            </a>
+          </div>
+        </li>
+      </ul>
+    </section>
+    <section class="cat" id="cat-مصادر-مجانية">
+      <h2 class="cat-title">ــ 🆓 مصادر مجانية <span class="cat-count">٥</span></h2>
+      <ul class="items">
+        <li class="item">
+<span class="item-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/></svg></span>
+          <button class="copy-btn" type="button" aria-label="انسخ الخبر"
+                  data-copy="**ــ Perplexity يمنح DeepSeek وGLM مجانًا حتى ١٥ ديسمبر**
+&gt; يشارك أريفند سرينيفاس، الرئيس التنفيذي لـ Perplexity، أن نموذجي DeepSeek v٤.١ Flash وGLM ٥.٣ Flash متاحان مجانًا عبر Perplexity Orchestrator API لحزمة أسبوعين.
+https://x.com/AravSrinivas/status/2128234534420484258">
+            <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="9" y="9" width="13" height="13" rx="2"/>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+            </svg>
+            <svg class="ic-done" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 6 9 17l-5-5"/>
+            </svg>
+          </button>
+          <a class="item-link" href="https://x.com/AravSrinivas/status/2128234534420484258" target="_blank" rel="noopener noreferrer">
+            <h3 class="item-title">Perplexity يمنح DeepSeek وGLM مجانًا حتى ١٥ ديسمبر</h3>
+          </a>
+          <p class="item-summary">يشارك أريفند سرينيفاس، الرئيس التنفيذي لـ Perplexity، أن نموذجي DeepSeek v٤.١ Flash وGLM ٥.٣ Flash متاحان مجانًا عبر Perplexity Orchestrator API لحزمة أسبوعين.</p>
+          <div class="item-foot">
+            <span class="item-meta">twitter-keyword · ٠٧-١٢-٢٠٢٦</span>
+            <a class="item-url" href="https://x.com/AravSrinivas/status/2128234534420484258" target="_blank" rel="noopener noreferrer">
+              فتح الرابط
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                   stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M19 12H5M12 19l-7-7 7-7"/>
+              </svg>
+            </a>
+          </div>
+        </li>
+        <li class="item">
+<span class="item-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/></svg></span>
+          <button class="copy-btn" type="button" aria-label="انسخ الخبر"
+                  data-copy="**ــ DeepAI يمنح DeepSeek V٤.١ Flash مجانًا في DeepAI Code**
+&gt; تعلن DeepAI أن نموذج DeepSeek V٤.١ Flash ١٠١٧ متاح مجانًا في DeepAI Code، فالنموذج الأساسي بلا تكلفة والنسخة السريعة بتكلفة بسيطة لكل طلب.
+https://x.com/DeepAI/status/2128272386927776115">
+            <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="9" y="9" width="13" height="13" rx="2"/>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+            </svg>
+            <svg class="ic-done" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 6 9 17l-5-5"/>
+            </svg>
+          </button>
+          <a class="item-link" href="https://x.com/DeepAI/status/2128272386927776115" target="_blank" rel="noopener noreferrer">
+            <h3 class="item-title">DeepAI يمنح DeepSeek V٤.١ Flash مجانًا في DeepAI Code</h3>
+          </a>
+          <p class="item-summary">تعلن DeepAI أن نموذج DeepSeek V٤.١ Flash ١٠١٧ متاح مجانًا في DeepAI Code، فالنموذج الأساسي بلا تكلفة والنسخة السريعة بتكلفة بسيطة لكل طلب.</p>
+          <div class="item-foot">
+            <span class="item-meta">twitter-keyword · ٠٧-١٢-٢٠٢٦</span>
+            <a class="item-url" href="https://x.com/DeepAI/status/2128272386927776115" target="_blank" rel="noopener noreferrer">
+              فتح الرابط
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                   stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M19 12H5M12 19l-7-7 7-7"/>
+              </svg>
+            </a>
+          </div>
+        </li>
+        <li class="item">
+<span class="item-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/></svg></span>
+          <button class="copy-btn" type="button" aria-label="انسخ الخبر"
+                  data-copy="**ــ Infron يوضح شروط نماذجه المجانية مع حد أدنى من الرصيد**
+&gt; تشير Infron إلى أن الاستخدام على نماذجها المجانية القياسية لا يخصم من الرصيد، لكنه يطلب تعبئة رصيد أدنى قيمته ٥ دولارات لمنع الاستغلال.
+https://x.com/InfronAI/status/2127833104585052202">
+            <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="9" y="9" width="13" height="13" rx="2"/>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+            </svg>
+            <svg class="ic-done" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 6 9 17l-5-5"/>
+            </svg>
+          </button>
+          <a class="item-link" href="https://x.com/InfronAI/status/2127833104585052202" target="_blank" rel="noopener noreferrer">
+            <h3 class="item-title">Infron يوضح شروط نماذجه المجانية مع حد أدنى من الرصيد</h3>
+          </a>
+          <p class="item-summary">تشير Infron إلى أن الاستخدام على نماذجها المجانية القياسية لا يخصم من الرصيد، لكنه يطلب تعبئة رصيد أدنى قيمته ٥ دولارات لمنع الاستغلال.</p>
+          <div class="item-foot">
+            <span class="item-meta">twitter-keyword · ٠٧-١٢-٢٠٢٦</span>
+            <a class="item-url" href="https://x.com/InfronAI/status/2127833104585052202" target="_blank" rel="noopener noreferrer">
+              فتح الرابط
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                   stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M19 12H5M12 19l-7-7 7-7"/>
+              </svg>
+            </a>
+          </div>
+        </li>
+        <li class="item">
+<span class="item-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/></svg></span>
+          <button class="copy-btn" type="button" aria-label="انسخ الخبر"
+                  data-copy="**ــ Kimi يمنح فرق البحث مكافآت مجانية للـ API**
+&gt; تعلن Moonshot عبر Kimi أنها تمنح فرق بحث مختارة مكافآت مجانية للواجهة البرمجية ووصولًا إلى أحدث نماذجها، مع فتح الدورة الأولى حتى ٨ ديسمبر.
+https://x.com/Kimi_Moonshot/status/2126154696947871760">
+            <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="9" y="9" width="13" height="13" rx="2"/>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+            </svg>
+            <svg class="ic-done" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 6 9 17l-5-5"/>
+            </svg>
+          </button>
+          <a class="item-link" href="https://x.com/Kimi_Moonshot/status/2126154696947871760" target="_blank" rel="noopener noreferrer">
+            <h3 class="item-title">Kimi يمنح فرق البحث مكافآت مجانية للـ API</h3>
+          </a>
+          <p class="item-summary">تعلن Moonshot عبر Kimi أنها تمنح فرق بحث مختارة مكافآت مجانية للواجهة البرمجية ووصولًا إلى أحدث نماذجها، مع فتح الدورة الأولى حتى ٨ ديسمبر.</p>
+          <div class="item-foot">
+            <span class="item-meta">twitter-keyword · ٠٧-١٢-٢٠٢٦</span>
+            <a class="item-url" href="https://x.com/Kimi_Moonshot/status/2126154696947871760" target="_blank" rel="noopener noreferrer">
+              فتح الرابط
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                   stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M19 12H5M12 19l-7-7 7-7"/>
+              </svg>
+            </a>
+          </div>
+        </li>
+        <li class="item">
+<span class="item-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/></svg></span>
+          <button class="copy-btn" type="button" aria-label="انسخ الخبر"
+                  data-copy="**ــ the tiny corp يقدّم رموزًا مجانية لنماذج Qwen وGLM**
+&gt; تشغيل the tiny corp خدمة استدلال تجريبية تمنح Qwen ٣.٨ Flash وGLM ٥.٣ Flash مجانًا، بنافذة سياق ٢٦٢ ألف وخمس اتصالات متزامنة كحد أقصى، مع تسجيل دخول عبر GitHub.
+https://x.com/__tinygrad__/status/2126140202557346044">
+            <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="9" y="9" width="13" height="13" rx="2"/>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+            </svg>
+            <svg class="ic-done" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 6 9 17l-5-5"/>
+            </svg>
+          </button>
+          <a class="item-link" href="https://x.com/__tinygrad__/status/2126140202557346044" target="_blank" rel="noopener noreferrer">
+            <h3 class="item-title">the tiny corp يقدّم رموزًا مجانية لنماذج Qwen وGLM</h3>
+          </a>
+          <p class="item-summary">تشغيل the tiny corp خدمة استدلال تجريبية تمنح Qwen ٣.٨ Flash وGLM ٥.٣ Flash مجانًا، بنافذة سياق ٢٦٢ ألف وخمس اتصالات متزامنة كحد أقصى، مع تسجيل دخول عبر GitHub.</p>
+          <div class="item-foot">
+            <span class="item-meta">twitter-keyword · ٠٧-١٢-٢٠٢٦</span>
+            <a class="item-url" href="https://x.com/__tinygrad__/status/2126140202557346044" target="_blank" rel="noopener noreferrer">
+              فتح الرابط
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                   stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M19 12H5M12 19l-7-7 7-7"/>
+              </svg>
+            </a>
+          </div>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <section class="archive" aria-labelledby="arc-h">
+    <h2 id="arc-h">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+           stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/>
+      </svg>
+      الأرشيف
+    </h2>
+    <div class="arc-list">
+      <a class="arc-item is-current" href="./AI-News_07-12-2026.html"><span class="arc-date">الاثنين ٧ ديسمبر ٢٠٢٦</span><span class="arc-count">٣٠ خبر</span></a>
+      <a class="arc-item" href="./AI-News_06-12-2026.html"><span class="arc-date">الأحد ٦ ديسمبر ٢٠٢٦</span><span class="arc-count">٣٨ خبر</span></a>
+      <a class="arc-item" href="./AI-News_04-12-2026.html"><span class="arc-date">الجمعة ٤ ديسمبر ٢٠٢٦</span><span class="arc-count">٣٠ خبر</span></a>
+      <a class="arc-item" href="./AI-News_01-12-2026.html"><span class="arc-date">الثلاثاء ١ ديسمبر ٢٠٢٦</span><span class="arc-count">٥٦ خبر</span></a>
+      <a class="arc-item" href="./AI-News_30-11-2026.html"><span class="arc-date">الاثنين ٣٠ نوفمبر ٢٠٢٦</span><span class="arc-count">٥٢ خبر</span></a>
+      <a class="arc-item" href="./AI-News_29-11-2026.html"><span class="arc-date">الأحد ٢٩ نوفمبر ٢٠٢٦</span><span class="arc-count">٥٥ خبر</span></a>
+      <a class="arc-item" href="./AI-News_28-11-2026.html"><span class="arc-date">السبت ٢٨ نوفمبر ٢٠٢٦</span><span class="arc-count">٥٢ خبر</span></a>
+      <a class="arc-item" href="./AI-News_27-11-2026.html"><span class="arc-date">الجمعة ٢٧ نوفمبر ٢٠٢٦</span><span class="arc-count">٣٠ خبر</span></a>
+      <a class="arc-item" href="./AI-News_25-11-2026.html"><span class="arc-date">الأربعاء ٢٥ نوفمبر ٢٠٢٦</span><span class="arc-count">٥٥ خبر</span></a>
+      <a class="arc-item" href="./AI-News_24-11-2026.html"><span class="arc-date">الثلاثاء ٢٤ نوفمبر ٢٠٢٦</span><span class="arc-count">٤٩ خبر</span></a>
+      <a class="arc-item" href="./AI-News_23-11-2026.html"><span class="arc-date">الاثنين ٢٣ نوفمبر ٢٠٢٦</span><span class="arc-count">٢٣ خبر</span></a>
+      <a class="arc-item" href="./AI-News_21-11-2026.html"><span class="arc-date">السبت ٢١ نوفمبر ٢٠٢٦</span><span class="arc-count">٤٤ خبر</span></a>
+      <a class="arc-item" href="./AI-News_17-11-2026.html"><span class="arc-date">الثلاثاء ١٧ نوفمبر ٢٠٢٦</span><span class="arc-count">٣٢ خبر</span></a>
+      <a class="arc-item" href="./AI-News_16-11-2026.html"><span class="arc-date">الاثنين ١٦ نوفمبر ٢٠٢٦</span><span class="arc-count">٢٢ خبر</span></a>
+      <a class="arc-item" href="./AI-News_15-11-2026.html"><span class="arc-date">الأحد ١٥ نوفمبر ٢٠٢٦</span><span class="arc-count">٤٤ خبر</span></a>
+      <a class="arc-item" href="./AI-News_14-11-2026.html"><span class="arc-date">السبت ١٤ نوفمبر ٢٠٢٦</span><span class="arc-count">٣٠ خبر</span></a>
+      <a class="arc-item" href="./AI-News_13-11-2026.html"><span class="arc-date">الجمعة ١٣ نوفمبر ٢٠٢٦</span><span class="arc-count">٢٠ خبر</span></a>
+      <a class="arc-item" href="./AI-News_12-11-2026.html"><span class="arc-date">الخميس ١٢ نوفمبر ٢٠٢٦</span><span class="arc-count">٤١ خبر</span></a>
+      <a class="arc-item" href="./AI-News_09-11-2026.html"><span class="arc-date">الاثنين ٩ نوفمبر ٢٠٢٦</span><span class="arc-count">٣٠ خبر</span></a>
+      <a class="arc-item" href="./AI-News_08-11-2026.html"><span class="arc-date">الأحد ٨ نوفمبر ٢٠٢٦</span><span class="arc-count">٢٧ خبر</span></a>
+      <a class="arc-item" href="./AI-News_02-11-2026.html"><span class="arc-date">الاثنين ٢ نوفمبر ٢٠٢٦</span><span class="arc-count">٣٩ خبر</span></a>
+      <a class="arc-item" href="./AI-News_01-11-2026.html"><span class="arc-date">الأحد ١ نوفمبر ٢٠٢٦</span><span class="arc-count">٤٤ خبر</span></a>
+      <a class="arc-item" href="./AI-News_30-10-2026.html"><span class="arc-date">الجمعة ٣٠ أكتوبر ٢٠٢٦</span><span class="arc-count">٤٤ خبر</span></a>
+      <a class="arc-item" href="./AI-News_29-10-2026.html"><span class="arc-date">الخميس ٢٩ أكتوبر ٢٠٢٦</span><span class="arc-count">٥٠ خبر</span></a>
+      <a class="arc-item" href="./AI-News_27-10-2026.html"><span class="arc-date">الثلاثاء ٢٧ أكتوبر ٢٠٢٦</span><span class="arc-count">٢٥ خبر</span></a>
+      <a class="arc-item" href="./AI-News_26-10-2026.html"><span class="arc-date">الاثنين ٢٦ أكتوبر ٢٠٢٦</span><span class="arc-count">٣٠ خبر</span></a>
+      <a class="arc-item" href="./AI-News_23-10-2026.html"><span class="arc-date">الجمعة ٢٣ أكتوبر ٢٠٢٦</span><span class="arc-count">٢٧ خبر</span></a>
+      <a class="arc-item" href="./AI-News_22-10-2026.html"><span class="arc-date">الخميس ٢٢ أكتوبر ٢٠٢٦</span><span class="arc-count">٢٢ خبر</span></a>
+      <a class="arc-item" href="./AI-News_13-10-2026.html"><span class="arc-date">الثلاثاء ١٣ أكتوبر ٢٠٢٦</span><span class="arc-count">٢٢ خبر</span></a>
+      <a class="arc-item" href="./AI-News_12-10-2026.html"><span class="arc-date">الاثنين ١٢ أكتوبر ٢٠٢٦</span><span class="arc-count">٢٠ خبر</span></a>
+    </div>
+  </section>
+
+  <footer>
+    <p>تُحدَّث النشرة يومياً · حقوق المحتوى متاحة للجميع</p>
+    <p><a href="./archive.html">أرشيف النشرات السابقة</a> · <a href="./index.html">أحدث عدد</a></p>
+  </footer>
+
+</div>
+<button class="to-top" type="button" id="toTop" aria-label="العودة إلى الأعلى">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+       stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M12 19V5M5 12l7-7 7 7"/>
+  </svg>
+</button>
+<div class="toast" id="toast" role="status" aria-live="polite">نُسخ الخبر</div>
+<script>
+(function () {
+  var toast = document.getElementById('toast');
+  var timer = null;
+
+  function showToast(msg) {
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer = setTimeout(function () { toast.classList.remove('show'); }, 1900);
+  }
+
+  function legacyCopy(text) {
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly', '');
+    ta.style.cssText = 'position:fixed;top:-9999px;opacity:0';
+    document.body.appendChild(ta);
+    ta.select();
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+    document.body.removeChild(ta);
+    return ok;
+  }
+
+  document.addEventListener('click', function (e) {
+    var btn = e.target.closest('.copy-btn');
+    if (!btn) return;
+    var text = btn.getAttribute('data-copy') || '';
+
+    function done(ok) {
+      if (!ok) { showToast('تعذّر النسخ'); return; }
+      btn.classList.add('is-copied');
+      showToast('نُسخ الخبر');
+      setTimeout(function () { btn.classList.remove('is-copied'); }, 1900);
+    }
+
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(text).then(
+        function () { done(true); },
+        function () { done(legacyCopy(text)); }
+      );
+    } else {
+      done(legacyCopy(text));
+    }
+  });
+})();
+
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('./sw.js').catch(function () {});
+}
+
+/* ── Reading progress + back to top ─────── */
+(function () {
+  var fill = document.getElementById('progressFill');
+  var top = document.getElementById('toTop');
+  var ticking = false;
+
+  function update() {
+    var d = document.documentElement;
+    var max = d.scrollHeight - window.innerHeight;
+    var y = window.scrollY || d.scrollTop || 0;
+    var pct = max > 0 ? (y / max) * 100 : 0;
+    if (pct < 0) pct = 0;
+    if (pct > 100) pct = 100;
+    fill.style.transform = 'scaleX(' + (pct / 100) + ')';
+    if (y > 400) { top.classList.add('show'); } else { top.classList.remove('show'); }
+    ticking = false;
+  }
+
+  function onScroll() {
+    if (!ticking) { ticking = true; window.requestAnimationFrame(update); }
+  }
+
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll, { passive: true });
+  update();
+
+  top.addEventListener('click', function () {
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
+  });
+})();
+
+/* ── Corporate professional mode ────────── */
+(function () {
+  var btn = document.getElementById('corpToggle');
+  var label = document.getElementById('corpLabel');
+  var KEY = 'vibe-news-corp';
+
+  function apply(on) {
+    document.body.classList.toggle('corp', on);
+    btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    label.textContent = on ? 'النمط التحريري' : 'النمط المؤسسي';
+    try { sessionStorage.setItem(KEY, on ? '1' : '0'); } catch (e) {}
+  }
+
+  var saved = '0';
+  try { saved = sessionStorage.getItem(KEY) || '0'; } catch (e) {}
+  apply(saved === '1');
+
+  btn.addEventListener('click', function () {
+    apply(!document.body.classList.contains('corp'));
+  });
+})();
+</script>
+</body>
+</html>
